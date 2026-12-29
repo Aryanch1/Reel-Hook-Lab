@@ -7,3 +7,5 @@ Plans the first 3 seconds of a Reel, TikTok or Short: hook formulas, on-screen t
 Run `/reel-hook-lab` followed by your video topic, platform and payoff — or just say "Hook my reel".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
